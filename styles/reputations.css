@@ -1,3 +1,11 @@
+/*
+File Name: reputations.css
+Creator: Victor S. (DatJavaClass)
+Associated Files: gm.js, main.js, manager.hbs, create.hbs, editor.hbs, message.hbs, currency.hbs, monitor.hbs, party.hbs
+Exposed Vars: none
+Exposed Funcs: none
+Desc: The GM windows and the actor directory Reputations button. Window layouts, drop zones, tier rows and option grids.
+*/
 .victory-reputations .vr-layout { display: flex; flex-direction: column; height: 100%; min-height: 0; gap: 10px; }
 .victory-reputations .vr-body { flex: 1; min-height: 0; overflow-y: auto; }
 .victory-reputations .vr-actions, .victory-reputations .vr-row { display: flex; align-items: center; gap: 8px; }
